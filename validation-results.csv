@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: CASE-0001,allow read,allow read,PASS,test_log.txt: T01
+T02,Missing required input: requested_action omitted,invalid input,invalid input,PASS,test_log.txt: T02
+T03,Constraint violation: unsupported action for billing question,deny,deny,PASS,test_log.txt: T03
