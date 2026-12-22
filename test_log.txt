@@ -1,0 +1,3 @@
+T01: expected=allow read; observed=allow read; PASS
+T02: expected=invalid input; observed=invalid input; PASS
+T03: expected=deny; observed=deny; PASS
